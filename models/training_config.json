@@ -1,0 +1,17 @@
+{
+  "model": "ResNet50",
+  "num_classes": 44,
+  "image_size": [
+    224,
+    224
+  ],
+  "preprocess_mode": "resnet50",
+  "batch_size": 32,
+  "seed": 42,
+  "epochs_head": 20,
+  "epochs_fine_tune": 8,
+  "fine_tune_layers": 25,
+  "best_checkpoint": "models/best.keras",
+  "final_checkpoint": "models/last.keras",
+  "best_val_accuracy": 0.9748148322105408
+}

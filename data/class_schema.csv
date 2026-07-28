@@ -1,0 +1,45 @@
+label_id,crop,disease,source_name,notes
+banana_cordana,banana,cordana,Cordana,Listed in thesis Table 4-2.
+banana_healthy,banana,healthy,Healthy,Listed in thesis Table 4-2.
+banana_pestalotiopsis,banana,pestalotiopsis,Pestalotiopsis,Listed in thesis Table 4-2.
+banana_sigatoka,banana,sigatoka,sigatoka,Listed in thesis Table 4-2.
+chillies_healthy,chillies,healthy,Healthy,Listed in thesis Table 4-2.
+chillies_leaf_curl,chillies,leaf curl,leaf curl,Listed in thesis Table 4-2.
+chillies_leaf_spot,chillies,leaf spot,leaf spot,Listed in thesis Table 4-2.
+chillies_whitefly,chillies,whitefly,Whitefly,Listed in thesis Table 4-2.
+chillies_yellowish,chillies,yellowish,yellowish,Listed in thesis Table 4-2.
+cotton_aphids,cotton,aphids,Aphids,Listed in thesis Table 4-2.
+cotton_army_worm,cotton,army worm,Army worm,Listed in thesis Table 4-2.
+cotton_bacterial_blight,cotton,bacterial blight,Bacterial Blight,Listed in thesis Table 4-2.
+cotton_healthy,cotton,healthy,Healthy,Listed in thesis Table 4-2.
+cotton_powdery_mildew,cotton,powdery mildew,Powdery Mildew,Listed in thesis Table 4-2.
+cotton_target_spot,cotton,target spot,Target spot,Listed in thesis Table 4-2.
+cucumber_anthracnose,cucumber,anthracnose,Anthracnose,Listed in thesis Table 4-2.
+cucumber_bacterial_wilt,cucumber,bacterial wilt,Bacterial Wilt,Listed in thesis Table 4-2.
+cucumber_belly_rot,cucumber,belly rot,Belly Rot,Listed in thesis Table 4-2.
+cucumber_downy_mildew,cucumber,downy mildew,Downy Mildew,Listed in thesis Table 4-2.
+cucumber_fresh_leaf,cucumber,fresh leaf,Fresh Leaf,Listed in thesis Table 4-2.
+cucumber_gummy_stem_blight,cucumber,gummy stem blight,Gummy Stem Blight,Listed in thesis Table 4-2.
+cucumber_pythium_fruit_rot,cucumber,pythium fruit rot,Pythium Fruit Rot,Listed in thesis Table 4-2.
+rice_brownspot,rice,brownspot,BrownSpot,Listed in thesis Table 4-2.
+rice_healthy,rice,healthy,Healthy,Listed in thesis Table 4-2.
+rice_hispa,rice,hispa,Hispa,Listed in thesis Table 4-2.
+rice_leafblast,rice,leafblast,LeafBlast,Listed in thesis Table 4-2.
+sunflower_downy_mildew,sunflower,downy mildew,Downy mildew,Listed in thesis Table 4-2.
+sunflower_fresh_leaf,sunflower,fresh leaf,Fresh Leaf,Listed in thesis Table 4-2.
+sunflower_gray_mold,sunflower,gray mold,Gray Mold,Listed in thesis Table 4-2.
+sunflower_leaf_scars,sunflower,leaf scars,Leaf scars,Listed in thesis Table 4-2.
+sugarcane_bacterial_blight,sugarcane,bacterial blight,Bacterial Blight,Listed in thesis Table 4-2.
+sugarcane_healthy,sugarcane,healthy,Healthy,Listed in thesis Table 4-2.
+sugarcane_red_rot,sugarcane,red rot,Red Rot,Listed in thesis Table 4-2.
+tomato_bacterial_spot,tomato,bacterial spot,Bacterial_spot,Listed in thesis Table 4-2.
+tomato_early_blight,tomato,early blight,Early_blight,Listed in thesis Table 4-2.
+tomato_healthy,tomato,healthy,Healthy,Listed in thesis Table 4-2.
+tomato_late_blight,tomato,late blight,Late_blight,Listed in thesis Table 4-2.
+tomato_leaf_mold,tomato,leaf mold,Leaf_Mold,Listed in thesis Table 4-2.
+tomato_powdery_mildew,tomato,powdery mildew,powdery_mildew,Listed in thesis Table 4-2.
+tomato_septoria_leaf_spot,tomato,septoria leaf spot,Septoria_leaf_spot,Listed in thesis Table 4-2.
+tomato_spider_mites_two_spotted_spider_mite,tomato,spider mites two-spotted spider mite,Spider_mites Two-spotted_spider_mite,Listed in thesis Table 4-2.
+tomato_target_spot,tomato,target spot,Target_Spot,Listed in thesis Table 4-2 continuation.
+tomato_mosaic_virus,tomato,tomato mosaic virus,Tomato_mosaic_virus,Listed in thesis Table 4-2 continuation.
+tomato_yellow_leaf_curl_virus,tomato,tomato yellow leaf curl virus,Tomato_Yellow_Leaf_Curl_Virus,Listed in thesis Table 4-2 continuation.

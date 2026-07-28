@@ -1,0 +1,276 @@
+{
+  "image_size": [
+    224,
+    224
+  ],
+  "input_mode": "rgb_float_0_255",
+  "preprocess_location": "inside_model",
+  "preprocess_mode": "resnet50",
+  "resize_filter": "bilinear_antialias",
+  "labels": [
+    {
+      "index": 0,
+      "id": "banana_cordana",
+      "crop": "banana",
+      "disease": "cordana"
+    },
+    {
+      "index": 1,
+      "id": "banana_healthy",
+      "crop": "banana",
+      "disease": "healthy"
+    },
+    {
+      "index": 2,
+      "id": "banana_pestalotiopsis",
+      "crop": "banana",
+      "disease": "pestalotiopsis"
+    },
+    {
+      "index": 3,
+      "id": "banana_sigatoka",
+      "crop": "banana",
+      "disease": "sigatoka"
+    },
+    {
+      "index": 4,
+      "id": "chillies_healthy",
+      "crop": "chillies",
+      "disease": "healthy"
+    },
+    {
+      "index": 5,
+      "id": "chillies_leaf_curl",
+      "crop": "chillies",
+      "disease": "leaf curl"
+    },
+    {
+      "index": 6,
+      "id": "chillies_leaf_spot",
+      "crop": "chillies",
+      "disease": "leaf spot"
+    },
+    {
+      "index": 7,
+      "id": "chillies_whitefly",
+      "crop": "chillies",
+      "disease": "whitefly"
+    },
+    {
+      "index": 8,
+      "id": "chillies_yellowish",
+      "crop": "chillies",
+      "disease": "yellowish"
+    },
+    {
+      "index": 9,
+      "id": "cotton_aphids",
+      "crop": "cotton",
+      "disease": "aphids"
+    },
+    {
+      "index": 10,
+      "id": "cotton_army_worm",
+      "crop": "cotton",
+      "disease": "army worm"
+    },
+    {
+      "index": 11,
+      "id": "cotton_bacterial_blight",
+      "crop": "cotton",
+      "disease": "bacterial blight"
+    },
+    {
+      "index": 12,
+      "id": "cotton_healthy",
+      "crop": "cotton",
+      "disease": "healthy"
+    },
+    {
+      "index": 13,
+      "id": "cotton_powdery_mildew",
+      "crop": "cotton",
+      "disease": "powdery mildew"
+    },
+    {
+      "index": 14,
+      "id": "cotton_target_spot",
+      "crop": "cotton",
+      "disease": "target spot"
+    },
+    {
+      "index": 15,
+      "id": "cucumber_anthracnose",
+      "crop": "cucumber",
+      "disease": "anthracnose"
+    },
+    {
+      "index": 16,
+      "id": "cucumber_bacterial_wilt",
+      "crop": "cucumber",
+      "disease": "bacterial wilt"
+    },
+    {
+      "index": 17,
+      "id": "cucumber_belly_rot",
+      "crop": "cucumber",
+      "disease": "belly rot"
+    },
+    {
+      "index": 18,
+      "id": "cucumber_downy_mildew",
+      "crop": "cucumber",
+      "disease": "downy mildew"
+    },
+    {
+      "index": 19,
+      "id": "cucumber_fresh_leaf",
+      "crop": "cucumber",
+      "disease": "fresh leaf"
+    },
+    {
+      "index": 20,
+      "id": "cucumber_gummy_stem_blight",
+      "crop": "cucumber",
+      "disease": "gummy stem blight"
+    },
+    {
+      "index": 21,
+      "id": "cucumber_pythium_fruit_rot",
+      "crop": "cucumber",
+      "disease": "pythium fruit rot"
+    },
+    {
+      "index": 22,
+      "id": "rice_brownspot",
+      "crop": "rice",
+      "disease": "brownspot"
+    },
+    {
+      "index": 23,
+      "id": "rice_healthy",
+      "crop": "rice",
+      "disease": "healthy"
+    },
+    {
+      "index": 24,
+      "id": "rice_hispa",
+      "crop": "rice",
+      "disease": "hispa"
+    },
+    {
+      "index": 25,
+      "id": "rice_leafblast",
+      "crop": "rice",
+      "disease": "leafblast"
+    },
+    {
+      "index": 26,
+      "id": "sunflower_downy_mildew",
+      "crop": "sunflower",
+      "disease": "downy mildew"
+    },
+    {
+      "index": 27,
+      "id": "sunflower_fresh_leaf",
+      "crop": "sunflower",
+      "disease": "fresh leaf"
+    },
+    {
+      "index": 28,
+      "id": "sunflower_gray_mold",
+      "crop": "sunflower",
+      "disease": "gray mold"
+    },
+    {
+      "index": 29,
+      "id": "sunflower_leaf_scars",
+      "crop": "sunflower",
+      "disease": "leaf scars"
+    },
+    {
+      "index": 30,
+      "id": "sugarcane_bacterial_blight",
+      "crop": "sugarcane",
+      "disease": "bacterial blight"
+    },
+    {
+      "index": 31,
+      "id": "sugarcane_healthy",
+      "crop": "sugarcane",
+      "disease": "healthy"
+    },
+    {
+      "index": 32,
+      "id": "sugarcane_red_rot",
+      "crop": "sugarcane",
+      "disease": "red rot"
+    },
+    {
+      "index": 33,
+      "id": "tomato_bacterial_spot",
+      "crop": "tomato",
+      "disease": "bacterial spot"
+    },
+    {
+      "index": 34,
+      "id": "tomato_early_blight",
+      "crop": "tomato",
+      "disease": "early blight"
+    },
+    {
+      "index": 35,
+      "id": "tomato_healthy",
+      "crop": "tomato",
+      "disease": "healthy"
+    },
+    {
+      "index": 36,
+      "id": "tomato_late_blight",
+      "crop": "tomato",
+      "disease": "late blight"
+    },
+    {
+      "index": 37,
+      "id": "tomato_leaf_mold",
+      "crop": "tomato",
+      "disease": "leaf mold"
+    },
+    {
+      "index": 38,
+      "id": "tomato_powdery_mildew",
+      "crop": "tomato",
+      "disease": "powdery mildew"
+    },
+    {
+      "index": 39,
+      "id": "tomato_septoria_leaf_spot",
+      "crop": "tomato",
+      "disease": "septoria leaf spot"
+    },
+    {
+      "index": 40,
+      "id": "tomato_spider_mites_two_spotted_spider_mite",
+      "crop": "tomato",
+      "disease": "spider mites two-spotted spider mite"
+    },
+    {
+      "index": 41,
+      "id": "tomato_target_spot",
+      "crop": "tomato",
+      "disease": "target spot"
+    },
+    {
+      "index": 42,
+      "id": "tomato_mosaic_virus",
+      "crop": "tomato",
+      "disease": "tomato mosaic virus"
+    },
+    {
+      "index": 43,
+      "id": "tomato_yellow_leaf_curl_virus",
+      "crop": "tomato",
+      "disease": "tomato yellow leaf curl virus"
+    }
+  ]
+}

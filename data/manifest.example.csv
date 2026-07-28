@@ -1,0 +1,6 @@
+path,label_id,crop,disease,source_dataset,split
+data/raw/banana_cordana/example_001.jpg,banana_cordana,banana,cordana,local,train
+data/raw/banana_cordana/example_002.jpg,banana_cordana,banana,cordana,local,val
+data/raw/banana_cordana/example_003.jpg,banana_cordana,banana,cordana,local,test
+data/field_raw/banana/Cordana/field_001.jpg,banana_cordana,banana,cordana,local_field,field_test
+data/raw/tomato_healthy/example_001.jpg,tomato_healthy,tomato,healthy,local,test

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crop Disease Detection</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div>
+          <p class="eyebrow">ResNet50</p>
+          <h1>Crop Disease Detection</h1>
+        </div>
+
+        <label class="field">
+          <span>API URL</span>
+          <input id="apiUrl" type="url" value="http://localhost:8000" />
+        </label>
+
+        <div class="status-row">
+          <span id="healthDot" class="dot"></span>
+          <span id="healthText">Checking API</span>
+        </div>
+      </aside>
+
+      <section class="workspace" aria-label="Prediction workspace">
+        <div class="capture-panel">
+          <div class="preview" id="preview">
+            <div class="leaf-mark" aria-hidden="true"></div>
+            <span id="previewText">No image selected</span>
+            <img id="imagePreview" alt="Selected crop leaf" hidden />
+          </div>
+
+          <div class="actions">
+            <label class="button secondary" for="imageInput">
+              <span class="icon">+</span>
+              <span>Select Image</span>
+            </label>
+            <input id="imageInput" type="file" accept="image/*" capture="environment" hidden />
+            <button id="predictButton" class="button primary" disabled>
+              <span class="icon">></span>
+              <span>Analyze</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="results-panel">
+          <div class="panel-heading">
+            <h2>Prediction</h2>
+            <span id="latency"></span>
+          </div>
+          <div id="resultList" class="result-list empty">Waiting for an image</div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

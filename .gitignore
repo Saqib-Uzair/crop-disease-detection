@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Ignore the contents but keep the folders, so a fresh clone or an unzipped archive still
+# shows the documented layout.
+data/raw/*
+!data/raw/.gitkeep
+data/field_raw/*
+!data/field_raw/.gitkeep
+data/samples/*
+!data/samples/.gitkeep
+data/manifest.csv
+data/*.parquet
+
+# Confusion-matrix images are large binaries; the metrics themselves are small and are
+# the evidence the README promises, so they stay tracked.
+docs/results/*.png
+
+models/*.keras
+models/*.h5
+models/*.onnx
+models/*.tflite
+models/*.pb
+models/checkpoints/
+
+frontend/.cache/
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/assets/model.tflite
+
+.env
+.DS_Store
