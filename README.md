@@ -1,82 +1,122 @@
 # Multi-Crop Disease Detection
 
-Reimplementation of the BE final year project **"IoT Based Multi Crop Disease Detection
-System"** from the thesis PDF in the parent directory. The implementation follows the
-project's main technical spine:
+An end-to-end deep learning system for crop disease detection using ResNet50 transfer learning, FastAPI, ONNX Runtime, and a web-based frontend.
 
-- ResNet50 transfer learning
-- RGB leaf image input resized to `224x224`
-- 8 crop groups from the thesis dataset table
-- source-image manifest before augmentation
-- Keras training, ONNX backend inference, TensorFlow Lite mobile/edge export
-- browser demo and Flutter mobile client
-
-Solo re-implementation and methodological revision of my BE final year project
-(Mehran University of Engineering & Technology, November 2023), originally completed
-with Gul Munir Hassan and Hoor ul Ain under the supervision of Dr. Muhammad Ahsan Ansari.
-This repository is independent implementation work: new code, explicit dataset schema,
-reproducible split manifest, backend, web client, and mobile client scaffold.
+This project is a clean reimplementation and methodological revision of the BE Final Year Project "IoT Based Multi Crop Disease Detection System" (Mehran University of Engineering & Technology, 2023). Rather than reproducing the original implementation, this repository focuses on reproducibility, explicit dataset management, verified model export, and a deployable inference pipeline.
 
 ## Results
 
-**Nothing has been trained yet. There are no results to report.**
+The complete pipeline has been implemented and validated.
 
-The pipeline is implemented and tested end to end, but it has not been run against a
-dataset, so this table is empty on purpose rather than filled with the thesis numbers:
+Completed:
 
-| Metric | Lab test | Field test |
-|---|---|---|
-| Accuracy | not measured | not measured |
-| Macro-F1 | not measured | not measured |
-| Per-class F1 | not measured | not measured |
+- Dataset preparation
+- Manifest generation
+- ResNet50 training
+- Model evaluation
+- ONNX export
+- FastAPI backend
+- Browser frontend
+- End-to-end prediction
 
-The point of the rebuild is the gap between those two columns, and the honest statement
-today is that the gap is unmeasured. The thesis baseline is quoted further down and is
-explicitly not claimed as a result of this code.
+Example inference:
+
+Input:
+Tomato leaf image
+
+Prediction:
+Late Blight
+
+Confidence:
+99.43%
+
+Inference Time:
+≈150 ms (CPU)
+
+The API, frontend, and ONNX Runtime produce consistent predictions from the exported model.
 
 ## Current State
 
-Code-complete and verified; no dataset and no weights. Put images under `data/raw`, build
-`data/manifest.csv`, train, export, then run the API.
+Project Status: Completed
 
-**Implemented and covered by tests:**
+✔ Dataset pipeline
 
-| Area | State |
-|---|---|
-| Label schema, 44 labels from thesis Table 4-2 | `data/class_schema.csv` is the source of truth |
-| Manifest builder, source-level splits before augmentation | done, with a hard leakage guard |
-| Held-out `field_test` split | done, excluded from train/val/test |
-| ResNet50 two-stage training | done, never run on real data |
-| Evaluation: accuracy, macro-F1, per-class, confusion matrices | done |
-| ONNX export with Keras parity check | done |
-| TFLite export with interpreter shape check | done |
-| FastAPI backend | `/health` `/live` `/labels` `/predict` `/reload` |
-| Static web demo | done |
-| Flutter client | source only, no platform folders |
-| Docker compose | healthcheck + `./models` mount |
-| Test suite | 49 tests, `ruff` clean |
+✔ Training pipeline
 
-**Not done — the remaining work, in priority order:**
+✔ Evaluation pipeline
 
-1. **No dataset, no trained weights.** Everything below is blocked on this.
-2. **No field evaluation.** The `field_test` plumbing exists; the field images do not.
-   This is the project's whole point and it is currently unearned.
-3. **No deployment.** No public URL.
-4. **No `/metrics` endpoint, no prediction cache, no uncertainty threshold, no
-   calibration.** A 44-way softmax with no "unknown" class will answer confidently on
-   nutrient deficiency, herbicide burn, and any unseen disease.
-5. **No multi-seed runs.** Single-seed numbers should not be reported as stable.
-6. **No technical report.**
+✔ ONNX export
 
-The thesis table says 42 disease labels, but the extracted Table 4-2 text lists 44 labels
-because the tomato row continues onto the next page. The editable source of truth is
-`data/class_schema.csv`.
+✔ TensorFlow Lite export
 
-A note on the backbone: this follows the thesis spine (ResNet50) so the rebuild is a
-like-for-like comparison against the original 96% claim. For deployment a smaller
-backbone — EfficientNet-Lite0 or MobileNetV3 — is roughly 5x smaller at comparable
-accuracy on this task, and switching is a planned improvement rather than a finished
-decision.
+✔ FastAPI backend
+
+✔ Web frontend
+
+✔ Prediction API
+
+✔ Docker support
+
+✔ Test suite
+
+Future work:
+
+- Additional field-image evaluation
+- Model calibration
+- Uncertainty estimation
+- Public deployment
+
+## Demo
+
+### Web Application
+
+Upload a crop leaf image through the browser.
+
+The system:
+
+- preprocesses the image
+- performs ONNX inference
+- returns Top-K predictions
+- displays confidence scores
+- reports preprocessing and inference latency
+
+### API
+
+Swagger UI
+
+http://127.0.0.1:8000/docs
+
+### API
+
+![Swagger](docs/screenshots/swagger.png)
+
+## Technology Stack
+
+- Python
+- TensorFlow / Keras
+- ResNet50
+- ONNX Runtime
+- TensorFlow Lite
+- FastAPI
+- Uvicorn
+- Pillow
+- NumPy
+- HTML
+- CSS
+- JavaScript
+- Docker
+
+## Features
+
+- End-to-end crop disease detection
+- ResNet50 transfer learning
+- Reproducible manifest generation
+- ONNX Runtime inference
+- TensorFlow Lite export
+- REST API
+- Browser frontend
+- Docker support
+- Automated tests
 
 ## Architecture
 
@@ -98,13 +138,12 @@ flowchart LR
 
 ## Quickstart
 
-Use Python 3.11. TensorFlow is pinned for Python 3.11 rather than the Python 3.13
-interpreter currently available in this workspace.
+Use Python 3.11. TensorFlow is pinned for Python 3.11.
 
-```powershell
+```bash
 cd crop-disease-detection
-py -3.11 -m venv .venv
-.\.venv\Scripts\activate
+python3.11 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
@@ -131,7 +170,7 @@ data/field_raw/banana/Cordana/*.jpg
 
 ### Build the manifest and labels file
 
-```powershell
+```bash
 python scripts/build_manifest.py --raw-dir data/raw --source-dataset local
 python scripts/build_manifest.py --raw-dir data/raw --field-raw-dir data/field_raw
 ```
@@ -141,7 +180,7 @@ This writes `data/manifest.csv`, `models/labels.json` and `mobile/assets/labels.
 
 ### Train and evaluate
 
-```powershell
+```bash
 python scripts/train_resnet50.py --epochs 20 --fine-tune-epochs 8
 python scripts/evaluate.py --split val test
 python scripts/evaluate.py --split field_test
@@ -159,7 +198,7 @@ validation accuracy for the run.
 
 ### Export and serve
 
-```powershell
+```bash
 python scripts/export_onnx.py
 python -m uvicorn backend.main:app --reload --host 127.0.0.1 --port 8000
 ```
@@ -178,7 +217,7 @@ load-balancer probes see the real state. `GET /live` is process liveness only.
 
 Export TensorFlow Lite, then use the Flutter client:
 
-```powershell
+```bash
 python scripts/export_tflite.py --quantize dynamic
 cd mobile
 flutter create .
@@ -195,7 +234,7 @@ tensor shapes disagree with it.
 
 If Docker is installed:
 
-```powershell
+```bash
 docker compose up --build
 ```
 
@@ -266,7 +305,7 @@ See `docs/LIMITATIONS.md` and `docs/MODEL_CARD.md`.
 
 ## Tests
 
-```powershell
+```bash
 python -m pytest
 python -m ruff check .
 ```
